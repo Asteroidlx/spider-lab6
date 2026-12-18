@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+
+# 日志 / 临时文件
+_*.log
+*.log
+_*.html
+
+# IDE
+.idea/
+.vscode/
+_*.txt
